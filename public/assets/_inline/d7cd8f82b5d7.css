@@ -1,0 +1,28 @@
+
+	:root {
+		--main-color: #1f4b3f;
+		--price-color: #1f4b3f;
+		--second-color: #f05223;
+		--main-text-color: #1b1b1b;
+		--header-bg-color: #f4f5f7;
+		--header-text-color: #1b1b1b;
+		--text-header-color: #1b1b1b;
+		--footer-bg-color: #081f18;
+		--footer-text-color: #a0aab2;
+		--footer-hover-color: #9ccc65;
+		--color_tag_sale: #801608;
+		--deal-border-color: #e5e7eb;
+		--voucher-bg-color: #fffbf4;
+		--voucher-border-color: #f1f3f5;
+		--voucher-text-color: #0f172a;
+		--collections-sales-bg-color: #fa5902;
+		--collections-sales-title-bg-color: #f05223;
+		--popup-color: #1f4b3f;
+		--border-color: #E5E7EB;
+		--slider-text-color: #1daa5a;
+		--flash-bg-color: #204b3f;
+		--flash-border-color: #204b3f;
+		--flash-text-color: #ffffff;
+		--topbar-bg-color: #1f4b3f;
+		--topbar-bg-text: #e5b367;
+	}
