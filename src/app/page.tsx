@@ -1,9 +1,6 @@
-export default function Home() {
-  return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
-  );
+import PageView from "@/components/sites/wolfpaint/PageView";
+import { home } from "@/lib/site-data";
+
+export default function HomePage() {
+  return <PageView page={home}/>;
 }
