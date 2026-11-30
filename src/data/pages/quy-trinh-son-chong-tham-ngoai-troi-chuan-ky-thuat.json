@@ -5,8 +5,8 @@
   "bodyId": "quy-trinh-son-chong-tham-ngoai-troi-chuan-ky-thuat",
   "bodyClass": "template-article",
   "css": [
-    "/assets/cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
-    "/assets/cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
     "/assets/_inline/d7cd8f82b5d7.css",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/wolf-main.scss.css",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/wolf-article.scss.css",
@@ -15,7 +15,7 @@
   "scripts": [
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/jquery.js",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/swiperjs.js",
-    "/assets/cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
+    "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/wolf-main.js",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/wolf-article.js",
     "/assets/NAD.dktcdn.net/100/687/443/themes/1140015/assets/quickview.js"
