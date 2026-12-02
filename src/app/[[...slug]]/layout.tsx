@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getPage } from "@/lib/pages";
@@ -18,6 +19,7 @@ export default async function RootLayout({ children, params }: Props) {
   return (
     <html lang="vi">
       <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" /><link rel="stylesheet" href="/fa-icon-size.css" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" />
         {page.css.map((href) => <link key={href} rel="stylesheet" href={href} />)}
       </head>
@@ -30,6 +32,7 @@ export default async function RootLayout({ children, params }: Props) {
           <div className="nad-credit">Design &amp; development by <a href="https://nadtech.app/">NAD</a> {" · "}<a href="https://maps.app.goo.gl/nGjwQy53cUoebNkU9">Google Maps</a></div>
         </div>
         <LegacyScripts src={page.scripts} inline={[...page.inline, ...layout.footerScripts]} />
+        <Script src="/gsap-fx.js" strategy="afterInteractive" />
       </body>
     </html>
   );

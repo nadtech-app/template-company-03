@@ -1,0 +1,22 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+@media (max-width: 1024px){.wolf-deal-section .deal-banner-left .deal-icon-wrapper i[class*="fa-"]{color:#fff !important;line-height:1}}
+.color-item-card .btn-heart.active i[class*="fa-"]{color:#853643;line-height:1}
+.wolf-color-collection .btn-wishlist:hover i[class*="fa-"]{color:var(--second-color);line-height:1}
+.promotion-section .promotion-section-content .date i[class*="fa-"]{color:var(--main-color);line-height:1}
+.wolf-color-palette .btn-wishlist:hover i[class*="fa-"]{color:var(--second-color);line-height:1}
+@media (max-width: 991px){.wolf-header .wolf-mega-content .mega-menu-main-cate-ul>li>a i[class*="fa-"]{color:#fff !important;line-height:1}}
+.wolf-header .wolf-mega-content .mega-menu-feature-product-list .wolf-mega-menu-product-item .product-card-info .product-rating .wolf-proudct-rating-star i[class*="fa-"]{color:var(--main-color);line-height:1}
+@media (max-width: 991px){.wolf-header .wolf-mega-content .mega-menu-feature-product-list .wolf-mega-menu-product-item .product-card-info .product-rating .wolf-proudct-rating-star i[class*="fa-"]{color:var(--second-color);line-height:1}}
+.wolf-header .keyword-pill i[class*="fa-"]{color:#adb5bd;line-height:1}
+.wolf-header .keyword-pill:hover i[class*="fa-"]{color:var(--main-color, #045032);line-height:1}
+.wolf-paint-footer .footer-menu li a:hover i[class*="fa-"]{color:var(--footer-hover-color);line-height:1}
+.wolf-paint-footer .footer-menu.contact-info li i[class*="fa-"]{color:var(--footer-hover-color);line-height:1}
+.wolf-product-item-card.product-card-fluent .product-rating .wolf-proudct-rating-star i[class*="fa-"]{color:var(--main-color);line-height:1}
+@media (min-width: 992px){#popup-cart-mobile .modal-content .noti-cart-count:hover i[class*="fa-"]{color:var(--second-color) !important;line-height:1}}
+.main-widget .main-icon i[class*="fa-"]{font-size:24px;color:#fff;line-height:1}
+.main-widget .ser-icon .item i[class*="fa-"]{font-size:20px;color:var(--popup-color, #1a4d35);line-height:1}
+.main-widget .close-icon i[class*="fa-"]{font-size:22px;line-height:1}
+.main-widget .def-content .def-header .header-icon i[class*="fa-"]{font-size:24px;line-height:1}
+.main-widget .def-content .def-header .close-icon i[class*="fa-"]{font-size:16px;line-height:1}
+.main-widget .def-content .def-body .item>a .img i[class*="fa-"]{font-size:20px;line-height:1}
+.main-widget .def-content .def-footer .footer-icon i[class*="fa-"]{font-size:16px;line-height:1}
